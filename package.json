@@ -1,0 +1,16 @@
+{
+  "name": "AST modify",
+  "version": "1.0.0",
+  "description": "Package of classes to modification of abstract syntax tree",
+  "main": "index.ts",
+  "keywords": ["ast", "modificator", "obfuscator", "obfuscation", "stencil", "stenciljs"],
+  "author": "Dmitry DarkAiR Romanov",
+  "license": "ISC",
+  "devDependencies": {
+    "@types/node": "^24.6.1",
+    "colorize-node": "^1.0.1",
+    "ts-morph": "^27.0.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  }
+}
